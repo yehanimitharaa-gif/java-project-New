@@ -8,7 +8,11 @@ import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
 public class AddFuelFrame extends JFrame {
-    private JTextField dateField, vehicleNumberField, tankLitersField,
+    /**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+	private JTextField dateField, vehicleNumberField, tankLitersField,
             fromField, toField, distanceField, fuelNeededField, receiverField;
     private JButton calculateButton, saveButton;
 
